@@ -1,4 +1,4 @@
-# 🎮 Tetris Game (C++ / Raylib)
+#  Tetris Game (C++ / Raylib)
 
 A fully functional **Tetris clone** built in **C++** using the **Raylib** graphics library.  
 Developed as part of the **CSE211: Data Structures** course to strengthen understanding of object-oriented design, data structures, and real-time game logic.
